@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Introduction</title>
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background-color: #f4f7f6;
+      }
+      .card {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        max-width: 450px; /* Increased width to perfectly fit two images side-by-side */
+        width: 100%;
+      }
+      .cta-button {
+        background-color: #0076ff;
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      .cta-button:hover {
+        background-color: #0056b3;
+      }
+      .profile-data {
+        display: none;
+        margin-top: 20px;
+        animation: fadeIn 0.5s ease-in-out forwards;
+      }
+      /* Container to align both images side-by-side */
+      .image-container {
+        display: flex;
+        justify-content: center;
+        gap: 15px; /* Adds clean spacing between the two pictures */
+        margin-bottom: 15px;
+      }
+      .profile-img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #0076ff;
+      }
+      h2 {
+        margin: 15px 0 5px 0;
+        color: #333;
+      }
+      p {
+        margin: 0;
+        color: #666;
+        font-size: 14px;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <!-- The button they click -->
+      <button class="cta-button" id="clickBtn" onclick="revealProfile()">
+        Click to view profile
+      </button>
+
+      <!-- The section hidden until clicked -->
+      <div class="profile-data" id="profileBox">
+        <div class="image-container">
+          <!-- First Image -->
+          <img src="clientoba1.jpg" alt="First Photo" class="profile-img" />
+          <!-- Second Image -->
+          <img src="clientoba2.jpg" alt="Second Photo" class="profile-img" />
+        </div>
+        <h2>MR. HANDSOME</h2>
+        <p>
+          Thank you for everything you've done, my handsome Mr. Perfect. You're
+          the best! 👌 I love you so much ❤️
+        </p>
+      </div>
+    </div>
+
+    <script>
+      function revealProfile() {
+        document.getElementById("profileBox").style.display = "block";
+        document.getElementById("clickBtn").style.display = "none";
+      }
+    </script>
+  </body>
+</html>
